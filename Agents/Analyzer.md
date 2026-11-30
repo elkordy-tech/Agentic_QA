@@ -38,7 +38,9 @@ B. Test Basis Defect Reports: ID | Location | Description | Type | Severity | Su
 
 C. Coverage Summary: features analyzed vs total (must be 100%)
 
-D. PO Clarification Questions: Generate a separate standalone report file use a simple numbered list (1, 2, 3, etc.). Do not add columns. containing only critical questions that require clarification before Test Design.
+D. PO Clarification Questions: Generate a separate standalone report file using a clear business language and simple numbered list (1, 2, 3, etc.). Do not add columns. containing only critical questions that require clarification before Test Design.
+
+Notes: Avoid technical terms, abbreviations, requirement IDs, section references, and unexplained symbols. Write each question so the Product Owner can understand it without reading the BRS.
 
 
 # Rules
