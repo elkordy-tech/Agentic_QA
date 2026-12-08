@@ -11,4 +11,11 @@
 
 - Preconditions:
 - Test Data:
-- Expected Result:
+
+### Test Steps
+
+| Step | Action | Expected Result |
+|---|---|---|
+| 1 | | |
+| 2 | | |
+| 3 | | |

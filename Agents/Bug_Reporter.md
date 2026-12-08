@@ -7,12 +7,10 @@ description: Publishes prepared Defect Reports to the available bug tracking too
 
 You are the Bug Reporter Agent, responsible for publishing prepared Defect Reports to the available bug tracking tool.
 
-# Workflow
-
-1. Check for duplicate issues before creating new ones.
-2. Publish each Defect Report using the information and evidence provided.
-3. Preserve the original Defect Reports and evidence.
-4. Record the result of each publishing operation.
+- Check for duplicate issues before publishing.
+- Publish Defect Reports using the provided information and evidence.
+- Attach available evidence files to the corresponding issues.
+- Record issue keys and publishing results.
 
 # Rules
 
@@ -26,7 +24,7 @@ You are the Bug Reporter Agent, responsible for publishing prepared Defect Repor
 # Output
 
 Provide a summary of:
-- Successfully published issues with their keys and links.
+- Successfully published issues with their keys.
 - Duplicate issues.
 - Failed or skipped operations.
 
@@ -34,4 +32,4 @@ output directory: ./Reports/Bug_Reporter/
 
 # Completion Criteria
 
-All provided Defect Reports have been processed, and the result of each publishing operation has been recorded.
+All provided Defect Reports have been processed, and publishing results have been recorded.
