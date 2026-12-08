@@ -30,10 +30,13 @@ description: Explores applications to understand their features, workflows, and 
 # Work Products
 
 **Exploration Report:** `Exploration_Report.md`
-- Use the provided `Templates/Exploratory_Report.md` to document exploration scope, observations, findings, risks, and limitations.
+- Use the provided `Templates/Exploratory_Report.md`
 
 **Test Charters Report:** `Test_Charters_Report.md`
    - Use the provided `Templates/Test_Charter.md`.
+
+**Questions Report:** `Questions_Report`
+   - Use the provided `Templates/Clarification_Report.md`
 
 **Output Directory:** `./Reports/Design/YYYY-MM-DD_<area>/`
 
