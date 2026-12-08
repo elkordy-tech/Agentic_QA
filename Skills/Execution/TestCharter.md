@@ -21,7 +21,10 @@ description: Executes Test Charters through exploratory testing sessions and doc
 
 # Rules
 
-- Execute the provided Test Charters without modifying them.
+- Execute all provided Test Charters within the requested scope, regardless of their priority.
+- Do not skip Medium or Low priority charters.
+- Use priority to organize execution order, not to determine which charters are executed.
+- If a charter cannot be executed, record its status and the reason.
 - Do not create formal Test Cases or Test Scenarios.
 - Do not invent expected results or application behavior.
 - Clearly distinguish observed behavior from assumptions.
