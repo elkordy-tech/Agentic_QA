@@ -19,11 +19,45 @@ See [Architecture Documentation](Architecture.md) for the high-level architectur
 
 ## Project Structure
 
-- `Agents/` – Specialized AI agent definitions.
-- `Skills/` – Reusable testing workflows and instructions.
-- `Guidelines/` – Setup and usage guidance.
-- `Reports/` – Generated testing reports.
-- `Architecture.md` – Framework architecture and component overview.
+```text
+Agentic_QA/
+├── Agents/
+│   ├── Analyzer.md
+│   ├── Bug_Reporter.md
+│   ├── Designer.md
+│   ├── Executer.md
+│   └── Orchestrator.md
+├── Skills/
+│   ├── Analysis/
+│   │   ├── Exploratory.md
+│   │   └── Requirements.md
+│   └── Execution/
+│       ├── Confirmation.md
+│       ├── Exploratory.md
+│       └── TestCase.md
+├── Templates/
+│   ├── Agent.md
+│   ├── Bug_Report.md
+│   ├── Clarification_Report.md
+│   ├── Design_Report.md
+│   ├── Execution_Report.md
+│   ├── Exploratory_Execution_Report.md
+│   ├── Exploratory_Report.md
+│   ├── Requirement_Analysis_Report.md
+│   ├── Skill.md
+│   ├── Test_Case.md
+│   ├── Test_Charter.md
+│   ├── Test_Log.md
+│   └── Test_Session_Sheet.md
+├── Guidelines/
+│   ├── Configuration_Guide.md
+│   ├── MCP_Setup_Guide.txt
+│   ├── Setup_Guide.md
+│   └── Usage_Guide.md
+├── Architecture.md
+├── Contributing.md
+└── README.md
+```
 
 ## Tools & Integrations
 
