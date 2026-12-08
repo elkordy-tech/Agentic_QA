@@ -34,12 +34,9 @@ description: Executes existing Test Cases, records execution results and support
 
 # Work Products
 
-1. **Test Execution Summary:** `Test_Execution_Summary.md` Use the provided `Templates/Execution_Report.md`
+**Test Logs:** `Test_Logs/`
+  - Use the provided `Templates/Test_Log.md`.
 
-2. **Test Logs:** `Test_Logs/` — Record execution results using the provided `Templates/Test_Log.md` template.
+**Output Directory:** `./Reports/Execution/YYYY-MM-DD_<area>/`
 
-3. **Defect Reports:** `Defect_Reports/` — Document confirmed defects using the provided `Templates/Bug_Report.md` template.
-
-**output directory: ./Reports/Execution/**
-
-**Output Directory:** `./Reports/Test_Execution/`
+Use a new run directory for each execution. If that directory already exists for a run on the same day and area, append the next available suffix, such as `_02`, rather than overwriting it.

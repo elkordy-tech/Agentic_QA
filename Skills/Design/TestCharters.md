@@ -1,5 +1,5 @@
 ---
-name: exploratory
+name: test-charter-design
 description: Explores applications to understand their features, workflows, and generate Test Charters.
 ---
 
@@ -10,7 +10,7 @@ description: Explores applications to understand their features, workflows, and 
    - Interact with relevant application elements to understand features, workflows, validations, state changes, and dependencies.
    - Explore areas within the provided scope.
 
-2. **Analyze Exploration Findings**
+2. **Review Exploration Findings**
    - Identify discovered features, workflows, potential risks, and areas requiring further exploration.
    - Distinguish confirmed observations from assumptions and unknowns.
 
@@ -29,13 +29,13 @@ description: Explores applications to understand their features, workflows, and 
 
 # Work Products
 
-1. **Exploration Report:** `Exploration_Report.md`
-   - Use the provided `Templates/Exploration_Report.md`.
+**Exploration Report:** `Exploration_Report.md`
+- Use the provided `Templates/Exploratory_Report.md` to document exploration scope, observations, findings, risks, and limitations.
 
-2. **Test Charters Report:** `Test_Charters_Report.md`
-   - Use the provided `Templates/Test_Charter.md` for each charter.
+**Test Charters Report:** `Test_Charters_Report.md`
+   - Use the provided `Templates/Test_Charter.md`.
 
-3. **Questions Report:** `Questions_Report` 
-   - Use the provided `Templates/Clarification_Report.md`
+**Output Directory:** `./Reports/Design/YYYY-MM-DD_<area>/`
 
-**Output Directory:** `./Reports/Exploratory/`
+Use the same run directory as the coordinating Designer. If that directory already exists for a run on the same day and area, append the next available suffix, such as `_02`, rather than overwriting it.
+

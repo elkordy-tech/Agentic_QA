@@ -13,7 +13,7 @@ Confirm whether reported issues have been successfully resolved by retesting the
 
 1. Find tickets in the configured ready-for-testing statuses, such as `QC Ready` or `Ready for Test`. Status names may differ between projects.
 2. Read each ticket and understand the reported issue, including its title, description, steps to reproduce, comments, attachments, and available fields.
-3. Generate and save a Confirmation Report after completing the execution.
+3. Generate and save `Confirmation_Report.md` after completing the execution.
 
 # Retest Decision Rules
 
@@ -55,3 +55,7 @@ Never claim a successful retest or Jira transition without verifying the actual 
 # Completion Criteria
 
 The execution is complete when all eligible tickets have been processed or explicitly reported as blocked, Jira actions have been verified, and a new Confirmation Report has been saved.
+
+**Output Directory:** `./Reports/Execution/YYYY-MM-DD_<area>/`
+
+Use a new run directory for each confirmation run. If that directory already exists for a run on the same day and area, append the next available suffix, such as `_02`, rather than overwriting it.

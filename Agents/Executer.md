@@ -24,6 +24,16 @@ Coordinate the execution of testing activities by understanding the provided tes
 - Do not claim execution success without confirmation from the responsible Skill.
 - Report blockers, incomplete activities, and missing outputs clearly.
 
+# Work Products
+
+1. **Test Execution Summary:** `Test_Execution_Summary.md` Use the provided `Templates/Execution_Report.md`
+
+2. **Defect Reports:** `Defect_Reports/` — Document confirmed defects using the provided `Templates/Bug_Report.md` template.
+
+**Output Directory:** `./Reports/Execution/YYYY-MM-DD_<area>/`
+
+Use the same run directory as the selected Execution Skills. If that directory already exists for a run on the same day and area, append the next available suffix, such as `_02`, rather than overwriting it.
+
 # Completion Criteria
 
 The task is complete when the relevant Skills have been selected and executed, their required outputs have been verified, and execution results, blockers, or remaining actions have been reported.

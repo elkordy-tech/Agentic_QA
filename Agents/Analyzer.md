@@ -18,6 +18,15 @@ Understand the user's request, discover available Analyzer Skills, select the ap
 - Respect user instructions and approval requirements.
 - Verify Skill outputs before reporting completion.
 
+# Work Products
+
+**Questions Report:** `Questions_Report`
+   - Use the provided `Templates/Clarification_Report.md`
+
+**Output Directory:** `./Reports/Analysis/YYYY-MM-DD_<area>/`
+
+Use the same run directory as the selected Analysis Skill. If that directory already exists for a run on the same day and area, append the next available suffix, such as `_02`, rather than overwriting it.
+
 # Completion Criteria
 
 The task is complete when the requested analysis activities have been coordinated, delegated Skills have completed their tasks, required outputs have been verified, and results or remaining blockers have been reported.

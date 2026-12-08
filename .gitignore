@@ -9,6 +9,7 @@
 .env
 .env.*
 !.env.example
+.Decisions.md
 
 # Runtime data
 .playwright-mcp/

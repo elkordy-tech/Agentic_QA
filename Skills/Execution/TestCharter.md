@@ -1,5 +1,5 @@
 ---
-name: exploratory-execution
+name: test-charter-execution
 description: Executes Test Charters through exploratory testing sessions and documents the results, findings, and supporting evidence.
 ---
 
@@ -33,13 +33,9 @@ description: Executes Test Charters through exploratory testing sessions and doc
 
 # Work Products
 
-1. **Exploratory Execution Report:** `Exploratory_Execution_Report.md`
-   - Use the provided `Templates/Exploratory_Execution_Report.md`.
+**Test Session Sheets:** `Test_Session_Sheets.md`
+   - Use the provided `Templates/Test_Session.md`.
 
-2. **Test Session Sheets:** `Test_Session_Sheets.md`
-   - Use the provided `Templates/Test_Session_Sheet.md`.
+**Output Directory:** `./Reports/Execution/YYYY-MM-DD_<area>/`
 
-3. **Defect Reports:** `Defect_Reports/`
-   - Use the provided `Templates/Bug_Report.md` for each confirmed defect.
-
-**Output Directory:** `./Reports/Exploratory_Execution/`
+Use a new run directory for each execution. If that directory already exists for a run on the same day and area, append the next available suffix, such as `_02`, rather than overwriting it.

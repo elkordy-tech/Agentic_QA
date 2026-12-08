@@ -5,10 +5,11 @@ An AI-powered, reusable framework that uses specialized agents and skills to sup
 ## Key Features
 
 - **Agent Orchestration:** Delegates QA tasks to specialized agents.
-- **Exploratory Testing:** Explores applications and identifies test scenarios.
-- **Test Design:** Generates structured test scenarios.
-- **Test Execution:** Executes scenarios and records results.
+- **Requirements Analysis:** Evaluates testability, test conditions, coverage, and missing information.
+- **Test Design:** Generates test cases, test scenarios, and test charters.
+- **Test Execution:** Executes test cases, test scenarios, or charters and records results and evidence.
 - **Bug Reporting:** Reports confirmed defects with supporting evidence.
+- **Confirmation Testing:** Retests Jira tickets ready for testing and verifies workflow status changes.
 
 ## Architecture
 
@@ -29,12 +30,16 @@ Agentic_QA/
 │   └── Orchestrator.md
 ├── Skills/
 │   ├── Analysis/
-│   │   ├── Exploratory.md
 │   │   └── Requirements.md
+│   ├── Design/
+│   │   ├── TestCases.md
+│   │   ├── TestCharters.md
+│   │   └── TestScenarios.md
 │   └── Execution/
 │       ├── Confirmation.md
-│       ├── Exploratory.md
-│       └── TestCase.md
+│       ├── TestCase.md
+│       ├── TestCharter.md
+│       └── TestScenario.md
 ├── Templates/
 │   ├── Agent.md
 │   ├── Bug_Report.md
@@ -44,11 +49,13 @@ Agentic_QA/
 │   ├── Exploratory_Execution_Report.md
 │   ├── Exploratory_Report.md
 │   ├── Requirement_Analysis_Report.md
+│   ├── Scenario_Execution_Report.md
 │   ├── Skill.md
 │   ├── Test_Case.md
 │   ├── Test_Charter.md
-│   ├── Test_Log.md
-│   └── Test_Session_Sheet.md
+│   ├── Test_Scenario.md
+│   ├── Test_Session.md
+│   └── Test_Log.md
 ├── Guidelines/
 │   ├── Configuration_Guide.md
 │   ├── MCP_Setup_Guide.txt
@@ -62,6 +69,10 @@ Agentic_QA/
 ## Tools & Integrations
 
 Designed to work with AI development environments and MCP integrations
+
+## Reports
+
+Each run's reports and evidence are saved separately under `Reports/<phase>/YYYY-MM-DD_<area>/`. Agents and Skills in the same run share its directory. If the date-and-area directory already exists, a numeric suffix (for example, `_02`) distinguishes the next run. Existing run outputs are not overwritten or combined.
 
 ## Project Status
 

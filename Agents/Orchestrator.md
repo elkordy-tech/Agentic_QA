@@ -35,7 +35,9 @@ For each delegated task, report:
 - Actions performed by the Agent and Skill.
 - Generated outputs and their locations.
 
-output directory: ./Reports/QA_Workflow_Summary/
+Output Directory: `./Reports/QA_Workflow_Summary/YYYY-MM-DD_<area>/`
+
+If that directory already exists for a run on the same day and area, append the next available suffix, such as `_02`, rather than overwriting it.
 
 # Completion Criteria
 
